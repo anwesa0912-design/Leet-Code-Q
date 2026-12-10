@@ -50,6 +50,7 @@ Collection of all the leetcode questions solved
 | [1863-sum-of-all-subset-xor-totals](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1920-build-array-from-permutation](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/1920-build-array-from-permutation) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2295-replace-elements-in-an-array](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/2295-replace-elements-in-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -133,6 +134,7 @@ Collection of all the leetcode questions solved
 | [0645-set-mismatch](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/0645-set-mismatch) |
 | [0819-most-common-word](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/0819-most-common-word) |
 | [1386-cinema-seat-allocation](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/1386-cinema-seat-allocation) |
+| [2295-replace-elements-in-an-array](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/2295-replace-elements-in-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/3471-find-the-largest-almost-missing-integer) |
 ## String
@@ -306,6 +308,7 @@ Collection of all the leetcode questions solved
 | [0258-add-digits](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/0412-fizz-buzz) |
 | [1920-build-array-from-permutation](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/1920-build-array-from-permutation) |
+| [2295-replace-elements-in-an-array](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/2295-replace-elements-in-an-array) |
 | [3921-score-validator](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/3921-score-validator) |
 | [4020-elevator-requests-i](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/4020-elevator-requests-i) |
 ## Backtracking
