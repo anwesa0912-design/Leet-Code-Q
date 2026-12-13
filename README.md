@@ -149,6 +149,7 @@ Collection of all the leetcode questions solved
 | [0405-convert-a-number-to-hexadecimal](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/0412-fizz-buzz) |
 | [0819-most-common-word](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/0819-most-common-word) |
+| [1844-replace-all-digits-with-characters](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/1844-replace-all-digits-with-characters) |
 | [2409-count-days-spent-together](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/2409-count-days-spent-together) |
 | [3921-score-validator](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/3921-score-validator) |
 | [3922-minimum-flips-to-make-binary-string-coherent](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/3922-minimum-flips-to-make-binary-string-coherent) |
