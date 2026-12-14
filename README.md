@@ -145,6 +145,7 @@ Collection of all the leetcode questions solved
 | [0071-simplify-path](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/0071-simplify-path) |
 | [0166-fraction-to-recurring-decimal](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/0166-fraction-to-recurring-decimal) |
 | [0205-isomorphic-strings](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/0205-isomorphic-strings) |
+| [0214-shortest-palindrome](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/0214-shortest-palindrome) |
 | [0344-reverse-string](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/0344-reverse-string) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/0412-fizz-buzz) |
@@ -332,4 +333,28 @@ Collection of all the leetcode questions solved
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/0037-sudoku-solver) |
+## Rolling Hash
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/0214-shortest-palindrome) |
+## String Matching
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/0214-shortest-palindrome) |
+## Hash Function
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/0214-shortest-palindrome) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/0214-shortest-palindrome) |
+## Z Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/0214-shortest-palindrome) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/anwesa0912-design/Leet-Code-Q/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
